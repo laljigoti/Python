@@ -1,0 +1,14 @@
+[project]
+name = "socket"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pymodbus>=3.16.2",
+]
+
+[tool.uv.workspace]
+members = [
+    "Gemini",
+]
